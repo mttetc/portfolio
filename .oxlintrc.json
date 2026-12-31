@@ -231,6 +231,7 @@
     }
   ],
   "ignorePatterns": [
+    ".claude",
     ".next",
     "node_modules",
     "*.config.js",
